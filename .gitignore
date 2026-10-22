@@ -1,0 +1,17 @@
+# python
+__pycache__
+
+# virtual environment
+.venv
+
+# api key
+*.key
+
+# local python configuration
+local_config.py
+
+# actual log data
+*.log
+
+# RO-Crate Zip-Files as these will be added in an extracted way
+*.zip
