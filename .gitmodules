@@ -1,3 +1,6 @@
 [submodule "1_lab-notebook-export_wp/tools/eln2crate"]
 	path = 1_lab-notebook-export_wp/tools/eln2crate
 	url = https://github.com/m6121/Structure-based-ELN2LOD.git
+[submodule "2_data-analysis-jupyter-export_wp/tools/jupyter2crate"]
+	path = 2_data-analysis-jupyter-export_wp/tools/jupyter2crate
+	url = https://github.com/m6121/Jupyter2Crate.git

@@ -15,3 +15,6 @@ local_config.py
 
 # RO-Crate Zip-Files as these will be added in an extracted way
 *.zip
+
+# Jupyter Notebook
+.ipynb_checkpoints
