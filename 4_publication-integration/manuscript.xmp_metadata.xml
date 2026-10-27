@@ -1,0 +1,28 @@
+<?xpacket begin="?" id="efa2925a-2fb8-4567-c515-0c296941c6"?>
+<x:xmpmeta xmlns:x="adobe:ns:meta/">
+<rdf:RDF 
+  xmlns:orkg="http://orkg.org/core#"
+  xmlns:orkg_property="http://orkg.org/property/"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+  <rdf:Description rdf:about="https://www.orkg.org/orkg/paper/efa2925a-2fb8-4567-c515-0c296941c6">
+    <rdf:type rdf:resource="http://orkg.org/core#Paper"/>
+    <orkg:hasResearchContribution>
+      <orkg:ResearchContribution rdf:about="https://www.orkg.org/orkg/paper/efa2925a-2fb8-4567-c515-0c296941c6/contribution_ORKG_default">
+          <orkg_property:Visualization><rdf:Description rdf:about="https://eln-provenance.elaine.uni-rostock.de/CA-Imaging-Stimulation-Analysis.ipynb/published_analysis/mfi_plot.pdf"><rdfs:label>\includegraphics [width=1\linewidth ]{imgs/mfi_plot.pdf}</rdfs:label></rdf:Description></orkg_property:Visualization>
+          <orkg_property:mean><rdf:Description rdf:about="http://protocols.elaine.uni-rostock.de/#result_3"><rdfs:label>164.9</rdfs:label></rdf:Description></orkg_property:mean>
+          <orkg_property:standard_deviation>10.23</orkg_property:standard_deviation>
+          <orkg_property:mean><rdf:Description rdf:about="http://protocols.elaine.uni-rostock.de/#result_1"><rdfs:label>178.2</rdfs:label></rdf:Description></orkg_property:mean>
+          <orkg_property:standard_deviation>9.5</orkg_property:standard_deviation>
+          <orkg_property:mean><rdf:Description rdf:about="http://protocols.elaine.uni-rostock.de/#result_4"><rdfs:label>162.5</rdfs:label></rdf:Description></orkg_property:mean>
+          <orkg_property:standard_deviation>9.9</orkg_property:standard_deviation>
+          <orkg_property:mean><rdf:Description rdf:about="http://protocols.elaine.uni-rostock.de/#result_5"><rdfs:label>131</rdfs:label></rdf:Description></orkg_property:mean>
+          <orkg_property:standard_deviation>9.1</orkg_property:standard_deviation>
+          <orkg_property:mean><rdf:Description rdf:about="http://protocols.elaine.uni-rostock.de/#result_2"><rdfs:label>119.5</rdfs:label></rdf:Description></orkg_property:mean>
+          <orkg_property:standard_deviation>8.9</orkg_property:standard_deviation>
+      </orkg:ResearchContribution>
+    </orkg:hasResearchContribution>
+  </rdf:Description>
+</rdf:RDF>
+</x:xmpmeta>
+<?xpacket end="r"?>

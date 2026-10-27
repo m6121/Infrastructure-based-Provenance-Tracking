@@ -1,0 +1,61 @@
+\documentclass[papersize=a4paper]{article}
+
+\usepackage{paralist}
+\usepackage[compatibility]{scikgtex}
+
+\usepackage{xcolor}
+\usepackage{graphicx}%
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage[htt]{hyphenat}
+
+\usepackage{authblk}
+\renewcommand{\Affilfont}{\footnotesize}
+\renewcommand{\Authfont}{\normalsize}
+\usepackage[margin=1in]{geometry}
+\usepackage{abstract}
+\definecolor{urostock}{rgb}{0,0.289,0.598}
+
+\title{\vspace{-5ex}From Planning to Publishing: Infrastructure-based Framework for Data and Workflow Provenance Tracking}
+\author[1]{Max Schröder}
+\affil[1]{University of Rostock, University Library, Rostock, Germany}
+
+\author[2]{Sascha Genehr}
+\affil[2]{Wismar University of Applied Sciences, Data Science and Machine Learning Group, Wismar, Germany}
+
+\author[3]{Tanja Auge}
+\affil[3]{University of Regensburg, Regensburg, Data Engineering Group, Regensburg, Germany}
+
+\author[4]{Susanne Stählke}
+\affil[4]{Rostock University Medical Centre, Institute of Cell Biology, Rostock, Germany}
+
+\author[3]{Meike Klettke}
+
+\author[2]{Frank Krüger}
+
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\begin{figure}[b!]
+    \centering
+    \contribution{Visualization}{\uri{https://eln-provenance.elaine.uni-rostock.de/CA-Imaging-Stimulation-Analysis.ipynb/published_analysis/mfi_plot.pdf}{\includegraphics[width=1\linewidth]{imgs/mfi_plot.pdf}}}
+    \caption{Example plot re-generated using our workflow from the original analysis~\cite{Staehlke2022} illustrating the intracellular calcium ion signal after 10 min electrical stimulation.}
+    \label{fig:mfi_plot}
+\end{figure}
+
+\begin{quote}
+    ``The Ca2+ level after ATP increased significantly for AC pre-stimulated cells with the settings 5~V\_20~Hz, 1~V\_20~Hz, 5~V\_7.9~Hz with MFI values of
+    \underline{\contribution{mean}{\uri{http://protocols.elaine.uni-rostock.de/#result_3}{164.9}}}~±~\underline{\contribution{standard deviation}{10.23}},
+    \underline{\contribution{mean}{\uri{http://protocols.elaine.uni-rostock.de/#result_1}{178.2}}}~±~\underline{\contribution{standard deviation}{9.5}}, and
+    \underline{\contribution{mean}{\uri{http://protocols.elaine.uni-rostock.de/#result_4}{162.5}}}~±~\underline{\contribution{standard deviation}{9.9}}, respectively;
+    compared to Controls (MFI: \underline{\contribution{mean}{\uri{http://protocols.elaine.uni-rostock.de/#result_5}{131}}}~±~\underline{\contribution{standard deviation}{9.1}}), and
+    1~V\_7.9~Hz (MFI: \underline{\contribution{mean}{\uri{http://protocols.elaine.uni-rostock.de/#result_2}{119.5}}}~±~\underline{\contribution{standard deviation}{8.9}}) [...].''~\cite{Staehlke2022}
+\end{quote}
+
+\bibliographystyle{acm}
+\bibliography{References}
+
+\end{document}
