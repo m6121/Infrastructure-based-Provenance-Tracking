@@ -4,3 +4,6 @@
 [submodule "2_data-analysis-jupyter-export_wp/tools/jupyter2crate"]
 	path = 2_data-analysis-jupyter-export_wp/tools/jupyter2crate
 	url = https://github.com/m6121/Jupyter2Crate.git
+[submodule "3_data-analysis-export_dp/tools/Analysis2LOD"]
+	path = 3_data-analysis-export_dp/tools/Analysis2LOD
+	url = https://github.com/TanjaAuge/Analysis2LOD.git
