@@ -1,0 +1,155 @@
+@prefix : <http://eln-provenance.elaine.uni-rostock.de/data-provenance/> .
+@prefix dwprov: <https://w3id.org/DWprov#> .
+@prefix ns1: <http://schema.org/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+:result_1 a prov:Entity ;
+    ns1:isPartOf <https://eln-provenance.elaine.uni-rostock.de/jupyter/CA-Imaging-Stimulation-Analysis.ipynb/cell/a8f2c0185946f7122b4ab3cee9bf3bf08e7871661ffbac4ade61c6636f417271> ;
+    rdfs:comment "result: time:240, type:1V_20Hz, round_mean:178.2" ;
+    prov:value "178.2" ;
+    prov:wasGeneratedBy :activity_result_1 .
+
+:result_2 a prov:Entity ;
+    ns1:isPartOf <https://eln-provenance.elaine.uni-rostock.de/jupyter/CA-Imaging-Stimulation-Analysis.ipynb/cell/a8f2c0185946f7122b4ab3cee9bf3bf08e7871661ffbac4ade61c6636f417271> ;
+    rdfs:comment "result: time:240, type:1V_7.9Hz, round_mean:119.5" ;
+    prov:value "119.5" ;
+    prov:wasGeneratedBy :activity_result_2 .
+
+:result_3 a prov:Entity ;
+    ns1:isPartOf <https://eln-provenance.elaine.uni-rostock.de/jupyter/CA-Imaging-Stimulation-Analysis.ipynb/cell/a8f2c0185946f7122b4ab3cee9bf3bf08e7871661ffbac4ade61c6636f417271> ;
+    rdfs:comment "result: time:240, type:5V_20Hz, round_mean:164.3" ;
+    prov:value "164.3" ;
+    prov:wasGeneratedBy :activity_result_3 .
+
+:result_4 a prov:Entity ;
+    ns1:isPartOf <https://eln-provenance.elaine.uni-rostock.de/jupyter/CA-Imaging-Stimulation-Analysis.ipynb/cell/a8f2c0185946f7122b4ab3cee9bf3bf08e7871661ffbac4ade61c6636f417271> ;
+    rdfs:comment "result: time:240, type:5V_7.9Hz, round_mean:162.5" ;
+    prov:value "162.5" ;
+    prov:wasGeneratedBy :activity_result_4 .
+
+:result_5 a prov:Entity ;
+    ns1:isPartOf <https://eln-provenance.elaine.uni-rostock.de/jupyter/CA-Imaging-Stimulation-Analysis.ipynb/cell/a8f2c0185946f7122b4ab3cee9bf3bf08e7871661ffbac4ade61c6636f417271> ;
+    rdfs:comment "result: time:240, type:US, round_mean:131.3" ;
+    prov:value "131.3" ;
+    prov:wasGeneratedBy :activity_result_5 .
+
+<https://eln-provenance.elaine.uni-rostock.de/jupyter/CA-Imaging-Stimulation-Analysis.ipynb/execution> ns1:hasPart :activity_result_1,
+        :activity_result_2,
+        :activity_result_3,
+        :activity_result_4,
+        :activity_result_5 .
+
+<semantic_eln_export/transformed/ro-crate_1021/Data/01_Zeitserie-nach-Stimulation_1V-20-Hz_def-Bereiche.csv> ns1:hasPart :ti_361 .
+
+<semantic_eln_export/transformed/ro-crate_1021/Data/02_Zeitserie-nach-Stimulation_5V-20-Hz_def-bereiche.csv> ns1:hasPart :ti_841 .
+
+<semantic_eln_export/transformed/ro-crate_1021/Data/03_Zeitserie-nach-Stimulation_Kontrolle_def-bereiche.csv> ns1:hasPart :ti_121 .
+
+<semantic_eln_export/transformed/ro-crate_1021/Data/04_Zeitserie-nach-Stimulation_5V-7.9Hz_def-bereiche.csv> ns1:hasPart :ti_1081 .
+
+<semantic_eln_export/transformed/ro-crate_1021/Data/05_Zeitserie-nach-Stimulation_1V-7.9Hz_def-bereiche.csv> ns1:hasPart :ti_601 .
+
+<semantic_eln_export/transformed/ro-crate_1022/Data/01_Zeitserie-nach-Stimulation_Kontrolle_def-bereiche.csv> ns1:hasPart :ti_121 .
+
+<semantic_eln_export/transformed/ro-crate_1022/Data/03_Zeitserie-nach-Stimulation_1V-7.9Hz_def.-bereiche.csv> ns1:hasPart :ti_601 .
+
+<semantic_eln_export/transformed/ro-crate_1022/Data/04_Zeitserie-nach-Stimulation_1V-20Hz_def-bereiche.csv> ns1:hasPart :ti_361 .
+
+<semantic_eln_export/transformed/ro-crate_1022/Data/05_Zeitserie-nach-Stimulation_5V-20Hz_def-bereiche-100-240.csv> ns1:hasPart :ti_841 .
+
+<semantic_eln_export/transformed/ro-crate_1022/Data/05_Zeitserie-nach-Stimulation_5V-20Hz_def-bereiche01-98.csv> ns1:hasPart :ti_841 .
+
+<semantic_eln_export/transformed/ro-crate_1022/Data/06_Zeitserie-nach-Stimulation_5V-7.9Hz-Wdh_def-Bereiche.csv> ns1:hasPart :ti_1081 .
+
+<semantic_eln_export/transformed/ro-crate_1042/Data/01_Zeitserie-nach-Stimulation_1V-20-Hz_def-bereiche.csv> ns1:hasPart :ti_361 .
+
+<semantic_eln_export/transformed/ro-crate_1042/Data/02_Zeitserie-nach-Stimulation_1V-7.9-Hz_def-bereiche.csv> ns1:hasPart :ti_601 .
+
+<semantic_eln_export/transformed/ro-crate_1042/Data/03_Zeitserie-nach-Stimulation_Kontrolle_def-bereiche.csv> ns1:hasPart :ti_121 .
+
+<semantic_eln_export/transformed/ro-crate_1042/Data/04_Zeitserie-nach-Stimulation_5V-7.9-Hz_def-Bereiche.csv> ns1:hasPart :ti_1081 .
+
+<semantic_eln_export/transformed/ro-crate_1042/Data/05_Zeitserie-nach-Stimulation_5V-20-Hz_def-bereiche.csv> ns1:hasPart :ti_841 .
+
+<semantic_eln_export/transformed/ro-crate_1071/Data/01_Zeitserie-nach-Stimulation_5V-7.9-Hz_def-bereiche-1-81.csv> ns1:hasPart :ti_1081 .
+
+<semantic_eln_export/transformed/ro-crate_1071/Data/01_Zeitserie-nach-Stimulation_5V-7.9-Hz_def-bereiche-82-240.csv> ns1:hasPart :ti_1081 .
+
+<semantic_eln_export/transformed/ro-crate_1071/Data/02_Zeitserie-nach-Stimulation_Kontrolle_def-Bereiche.csv> ns1:hasPart :ti_121 .
+
+<semantic_eln_export/transformed/ro-crate_1071/Data/03_Zeitserie-nach-Stimulation_5V-20-Hz_def-Bereiche-1-88.csv> ns1:hasPart :ti_841 .
+
+<semantic_eln_export/transformed/ro-crate_1071/Data/03_Zeitserie-nach-Stimulation_5V-20-Hz_def-Bereiche-89-240.csv> ns1:hasPart :ti_841 .
+
+<semantic_eln_export/transformed/ro-crate_1071/Data/04_Zeitserie-nach-Stimulation_1V-20-Hz_def-bereiche-1-89.csv> ns1:hasPart :ti_361 .
+
+<semantic_eln_export/transformed/ro-crate_1071/Data/04_Zeitserie-nach-Stimulation_1V-20-Hz_def-bereiche-90-240.csv> ns1:hasPart :ti_361 .
+
+<semantic_eln_export/transformed/ro-crate_1071/Data/05_Zeitserie-nach-Stimulation_1V-7.9-Hz_def-bereiche.csv> ns1:hasPart :ti_601 .
+
+<semantic_eln_export/transformed/ro-crate_1124/Data/01_Zeitserie-nach-Stimulation_Kontrolle_def-Bereiche.csv> ns1:hasPart :ti_121 .
+
+<semantic_eln_export/transformed/ro-crate_1124/Data/02_Zeitserie-nach-Stimulation_1V-7.9Hz_def.-Bereiche.csv> ns1:hasPart :ti_601 .
+
+<semantic_eln_export/transformed/ro-crate_1124/Data/03_Zeitserie-nach-Stimulation_5V-7.9Hz_def-Berieche.csv> ns1:hasPart :ti_1081 .
+
+<semantic_eln_export/transformed/ro-crate_1124/Data/04_nach-Stimulation_5V-20Hz_def-bereich.csv> ns1:hasPart :ti_841 .
+
+<semantic_eln_export/transformed/ro-crate_1124/Data/05_nach-Stimulation_1V-20Hz_def.-bereiche.csv> ns1:hasPart :ti_361 .
+
+<semantic_eln_export/transformed/ro-crate_942/Data/02_Zeitserie-nach-Stimulation_5V_7.9Hz_def-Bereiche.csv> ns1:hasPart :ti_1081 .
+
+<semantic_eln_export/transformed/ro-crate_942/Data/03_Zeitserie-nach-Stimulation_1V_7.9Hz_def-bereiche.csv> ns1:hasPart :ti_601 .
+
+<semantic_eln_export/transformed/ro-crate_942/Data/04_Zeitserie-nach-Stimulation_1V_20Hz_def-bereiche.csv> ns1:hasPart :ti_361 .
+
+<semantic_eln_export/transformed/ro-crate_942/Data/05_Zeitserie-nach-Stimulation_5V_20Hz_def-bereiche.csv> ns1:hasPart :ti_841 .
+
+<semantic_eln_export/transformed/ro-crate_942/Data/06_Zeitserie-nach-Stimulation_Kontrolle_def-bereiche.csv> ns1:hasPart :ti_121 .
+
+:activity_result_1 a prov:Activity ;
+    prov:used :ti_361 ;
+    dwprov:hasHowDataProvenance [ prov:value "ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361 + ti_361" ] ;
+    dwprov:hasWhereDataProvenance [ prov:value "ti_361" ] ;
+    dwprov:hasWhyDataProvenance [ prov:value "{{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361},{ti_361}}" ] .
+
+:activity_result_2 a prov:Activity ;
+    prov:used :ti_601 ;
+    dwprov:hasHowDataProvenance [ prov:value "ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601 + ti_601" ] ;
+    dwprov:hasWhereDataProvenance [ prov:value "ti_601" ] ;
+    dwprov:hasWhyDataProvenance [ prov:value "{{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601},{ti_601}}" ] .
+
+:activity_result_3 a prov:Activity ;
+    prov:used :ti_841 ;
+    dwprov:hasHowDataProvenance [ prov:value "ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841 + ti_841" ] ;
+    dwprov:hasWhereDataProvenance [ prov:value "ti_841" ] ;
+    dwprov:hasWhyDataProvenance [ prov:value "{{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841},{ti_841}}" ] .
+
+:activity_result_4 a prov:Activity ;
+    prov:used :ti_1081 ;
+    dwprov:hasHowDataProvenance [ prov:value "ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081 + ti_1081" ] ;
+    dwprov:hasWhereDataProvenance [ prov:value "ti_1081" ] ;
+    dwprov:hasWhyDataProvenance [ prov:value "{{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081},{ti_1081}}" ] .
+
+:activity_result_5 a prov:Activity ;
+    prov:used :ti_121 ;
+    dwprov:hasHowDataProvenance [ prov:value "ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121 + ti_121" ] ;
+    dwprov:hasWhereDataProvenance [ prov:value "ti_121" ] ;
+    dwprov:hasWhyDataProvenance [ prov:value "{{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121},{ti_121}}" ] .
+
+:ti_121 a prov:Entity ;
+    rdfs:comment " ti (original): time:240, r1_1:254.7115385, r2_1:167.6217949, r3_1:114.1509434, r4_1:171.2848485, r5_1:83.33116883, r6_1:153.54375, r7_1:75.92307692, r8_1:81.30188679, r9_1:249.29375, r10_1:186.1949686, r1_2:79.66666667, r2_2:57.15131579, r3_2:118.6397516, r4_2:140.6521739, r5_2:220.00625, r6_2:49.84375, r7_2:57.6163522, r8_2:119.9056604, r9_2:137.9102564, r10_2:191.1533742, r1_3:123.5, r2_3:65.66455696, r3_3:68.02484472, r4_3:74.01282051, r5_3:62.80084746, r6_3:201.4355828, r7_3:53.07831325, r8_3:56.76875, r9_3:122.0076336, r10_3:117.4155844, r1_4:34.74846626, r2_4:189.2857143, r3_4:141.9119497, r4_4:119.5688623, r5_4:177.0328947, r6_4:45.72727273, r7_4:224.3461538, r8_4:67.8974359, r9_4:53.25974026, r10_4:101.1883117, r1_5:254.6089744, r2_5:198.0384615, r3_5:66.91304348, r4_5:113.7289157, r5_5:29.29447853, r6_5:131.6166667, r7_5:246.45, r8_5:174.8614458, r9_5:219.60625, r10_5:58.0974026, r1_6:229.0394737, r2_6:76.26415094, r3_6:255.0, r4_6:37.26380368, r5_6:227.2955975, r6_6:254.075, r7_6:225.6459627, r8_6:107.5157233, r9_6:109.1558442, r10_6:54.18867925, type:US, provid:ti_121" .
+
+:ti_601 a prov:Entity ;
+    rdfs:comment " ti (original): time:240, r1_1:136.9935065, r2_1:74.85093168, r3_1:163.3987342, r4_1:167.4545455, r5_1:24.75324675, r6_1:200.2974684, r7_1:252.9509202, r8_1:255.0, r9_1:142.9245283, r10_1:199.1623377, r1_2:54.1625, r2_2:129.4347826, r3_2:99.18589744, r4_2:88.88311688, r5_2:255.0, r6_2:34.83333333, r7_2:65.42763158, r8_2:113.4407895, r9_2:107.2641509, r10_2:103.5460123, r1_3:176.26875, r2_3:92.18125, r3_3:129.95, r4_3:150.439759, r5_3:64.68987342, r6_3:254.8782051, r7_3:164.8238994, r8_3:253.6842105, r9_3:180.9236641, r10_3:95.00649351, r1_4:80.05194805, r2_4:124.483871, r3_4:190.9371069, r4_4:231.5657895, r5_4:231.3974359, r6_4:111.0125, r7_4:168.6564417, r8_4:113.1746988, r9_4:56.40625, r10_4:61.5408805, r1_5:77.67901235, r2_5:64.15584416, r3_5:23.48717949, r4_5:42.24358974, r5_5:138.8867925, r6_5:61.93865031, r7_5:54.5375, r8_5:63.66492147, r9_5:123.239521, r10_5:77.19480519, r1_6:93.26923077, r2_6:23.31012658, r3_6:50.18041237, r4_6:48.68125, r5_6:36.24675325, r6_6:95.90131579, r7_6:37.47826087, r8_6:132.0263158, r9_6:67.13924051, r10_6:255.0, type:1V_7.9Hz, provid:ti_601" .
+
+:ti_1081 a prov:Entity ;
+    rdfs:comment " ti (original): time:240, r1_1:194.8026316, r2_1:134.5641026, r3_1:213.7922078, r4_1:204.7435897, r5_1:191.9044586, r6_1:255.0, r7_1:255.0, r8_1:76.32298137, r9_1:255.0, r10_1:145.2484472, r1_2:54.29605263, r2_2:66.5625, r3_2:59.33766234, r4_2:101.9294872, r5_2:134.95625, r6_2:128.4658385, r7_2:39.91875, r8_2:39.96268657, r9_2:250.3018868, r10_2:172.5031447, r1_3:249.4078947, r2_3:108.0833333, r3_3:252.5183246, r4_3:221.8481013, r5_3:168.1572327, r6_3:244.7371795, r7_3:247.28125, r8_3:220.5584416, r9_3:87.872, r10_3:205.2727273, r1_4:64.92857143, r2_4:252.7820513, r3_4:251.7857143, r4_4:255.0, r5_4:210.6064516, r6_4:160.7643312, r7_4:146.552795, r8_4:254.9556962, r9_4:196.5696203, r10_4:255.0, r1_5:83.16233766, r2_5:59.88461538, r3_5:37.11038961, r4_5:237.49375, r5_5:192.2692308, r6_5:58.2012987, r7_5:213.7043011, r8_5:78.19480519, r9_5:52.41558442, r10_5:232.382716, r1_6:106.3694268, r2_6:180.7564103, r3_6:197.3333333, r4_6:255.0, r5_6:254.6623377, r6_6:150.3975904, r7_6:121.552795, r8_6:53.96103896, r9_6:102.6855346, r10_6:54.85714286, type:5V_7.9Hz, provid:ti_1081" .
+
+:ti_361 a prov:Entity ;
+    rdfs:comment " ti (original): time:240, r1_1:199.0328947, r2_1:166.8862275, r3_1:143.9819277, r4_1:204.9272727, r5_1:115.3355263, r6_1:254.0127389, r7_1:194.3355263, r8_1:255.0, r9_1:68.47852761, r10_1:255.0, r1_2:254.5582822, r2_2:83.69811321, r3_2:139.7658228, r4_2:196.8076923, r5_2:255.0, r6_2:127.6089744, r7_2:215.3987342, r8_2:122.3214286, r9_2:255.0, r10_2:255.0, r1_3:93.61538462, r2_3:215.497006, r3_3:251.9025974, r4_3:112.46875, r5_3:67.49681529, r6_3:64.52258065, r7_3:94.90184049, r8_3:180.754717, r9_3:73.26262626, r10_3:95.44871795, r1_4:77.33974359, r2_4:30.8164557, r3_4:190.8129032, r4_4:240.3461538, r5_4:255.0, r6_4:105.6688312, r7_4:82.54716981, r8_4:101.7307692, r9_4:230.2564103, r10_4:180.5324675, r1_5:168.8007813, r2_5:255.0, r3_5:254.4213836, r4_5:255.0, r5_5:240.0625, r6_5:255.0, r7_5:105.9285714, r8_5:255.0, r9_5:255.0, r10_5:99.79220779, r1_6:254.0844156, r2_6:215.2409639, r3_6:47.5125, r4_6:240.4480519, r5_6:254.9936709, r6_6:210.4402516, r7_6:246.2658228, r8_6:84.55194805, r9_6:233.3962264, r10_6:252.490566, type:1V_20Hz, provid:ti_361" .
+
+:ti_841 a prov:Entity ;
+    rdfs:comment " ti (original): time:240, r1_1:93.94545455, r2_1:129.6948052, r3_1:255.0, r4_1:98.01840491, r5_1:186.6981132, r6_1:131.2564103, r7_1:178.4534161, r8_1:249.8711656, r9_1:252.6265823, r10_1:253.2578616, r1_2:254.9615385, r2_2:223.0909091, r3_2:52.1626506, r4_2:63.8961039, r5_2:102.6459627, r6_2:52.8974359, r7_2:170.4556962, r8_2:254.7987013, r9_2:149.6923077, r10_2:59.95, r1_3:79.46385542, r2_3:216.1842105, r3_3:222.9631902, r4_3:225.5974026, r5_3:255.0, r6_3:231.7948718, r7_3:238.1233766, r8_3:155.1349693, r9_3:203.425, r10_3:173.71875, r1_4:158.7402597, r2_4:254.7105263, r3_4:254.3975155, r4_4:253.2866242, r5_4:237.4090909, r6_4:73.02409639, r7_4:24.45962733, r8_4:49.52830189, r9_4:203.2298137, r10_4:255.0, r1_5:117.3540373, r2_5:69.42944785, r3_5:209.8026316, r4_5:223.0301205, r5_5:255.0, r6_5:195.7861635, r7_5:254.9625, r8_5:213.28125, r9_5:255.0, r10_5:69.34730539, r1_6:76.6625, r2_6:41.42487047, r3_6:45.41509434, r4_6:226.9939024, r5_6:43.99375, r6_6:193.6018519, r7_6:46.22077922, r8_6:20.6025641, r9_6:157.2763158, r10_6:165.4671053, type:5V_20Hz, provid:ti_841" .
+
