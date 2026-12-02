@@ -7,3 +7,6 @@
 [submodule "3_data-analysis-export_dp/tools/Analysis2LOD"]
 	path = 3_data-analysis-export_dp/tools/Analysis2LOD
 	url = https://github.com/TanjaAuge/Analysis2LOD.git
+[submodule "DWprov"]
+	path = DWprov
+	url = https://github.com/sgenehr/DWprov.git
