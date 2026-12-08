@@ -1,0 +1,33 @@
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+PREFIX gndo: <https://d-nb.info/standards/elementset/gnd#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX schema: <http://schema.org/>
+PREFIX rocrate: <https://w3id.org/ro/crate/1.2/context#>
+
+# The following query answers the question:
+# > Who was involved in conducting the experiment and performing the data analysis for the mean of 178.2
+#
+# It involves the ELN experiment, the Jupyter Notebook analysis as well as both provenance types:
+# workflow provenance (wp – prefix) and data provenance (dp - prefix)
+
+SELECT ?eln_protocol ?experimentalist ?eln_step ?nb_activity ?data_analyst
+  ?data_analyst_id ?affiliation ?affiliation_id ?eln_source ?wp_source
+  ?dp_source
+WHERE {
+  ?affiliation_id foaf:name ?affiliation .
+  ?data_analyst_id gndo:affiliation ?affiliation_id .
+  ?data_analyst_id foaf:name ?data_analyst .
+  ?nb_activity prov:wasAssociatedWith ?data_analyst_id .
+  ?nb_activity schema:hasPart ?dp_activity .
+  ?eln_protocol prov:qualifiedAssociation ?association .
+  ?association prov:agent ?agent .
+  ?agent foaf:name ?experimentalist .
+  ?eln_protocol rocrate:hasPart ?eln_step .
+  ?eln_source prov:wasGeneratedBy ?eln_step .
+  ?wp_source prov:wasDerivedFrom ?eln_source.
+  ?wp_source schema:hasPart ?dp_source .
+  ?dp_activity prov:used ?dp_source .
+  ?dp_result prov:wasGeneratedBy ?dp_activity .
+  ?dp_result prov:value "178.2" .
+}

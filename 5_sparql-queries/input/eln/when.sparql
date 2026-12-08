@@ -1,0 +1,23 @@
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rocrate: <https://w3id.org/ro/crate/1.2/context#>
+PREFIX eln: <https://eln-provenance.elaine.uni-rostock.de/protocols/>
+
+# The following query answers the question:
+# > When was a particular activity performed within an experiment?
+
+SELECT ?activity ?time
+  (COUNT(DISTINCT ?prev_phase) AS ?prevphases)
+  (COUNT(DISTINCT ?prev_activity) AS ?prevsteps)
+WHERE {
+  ?experiment rocrate:hasPart ?phase .
+  ?phase rocrate:hasPart ?activity .
+  ?activity rocrate:startTime ?time .
+  OPTIONAL { ?phase (prov:wasInformedBy)+ ?prev_phase }
+  OPTIONAL { ?activity (prov:wasInformedBy)+ ?prev_activity }
+}
+GROUP BY ?experiment ?phase ?activity ?time
+ORDER BY ?experiment ASC(?prevphases) ASC(?prevsteps)

@@ -1,0 +1,21 @@
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX eln: <https://eln-provenance.elaine.uni-rostock.de/protocols/>
+
+# The following query answers the question:
+# > Why was a particular experiment done?
+
+SELECT
+  ?template
+  ?protocol
+  ?objective
+WHERE {
+  ?protocol prov:qualifiedAssociation ?association .
+  ?association prov:hadPlan ?plan .
+  ?plan foaf:name ?template .
+  ?protocol <http://purl.obolibrary.org/obo/OBI_0000417> ?objective_id .
+  ?objective_id rdfs:label ?objective
+}

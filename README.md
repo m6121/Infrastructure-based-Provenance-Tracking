@@ -19,7 +19,8 @@ In order to reference this bundle, please consider the information in the [CITAT
 
 ## Project structure
 
-The main folder structure is named using the following schema:
+The project consist of several infrastructure components respectively use case components and the `DWprov` ontology.
+The folder structure for each component is named using the following schema:
 `N_desc_[wp|dp]`
 with:
 * `N` being the order of the component in the pipeline
@@ -77,3 +78,10 @@ The main purpose is easier reading of input data in the R data analysis.*
 The integration of the extracted semantic knowledge into the manuscript is illustrated in folder `4_publication-integration`.
 The `manuscript.tex` contains the source code of the manuscript.
 Compilation of the manuscript creates `manuscript.xmp_metadata.xml` as a sidecar to the corresponding PDF file.
+
+## SPARQL Queries
+
+The folder `5_sparql-queries` contains SPARQL queries over the semantic models created by the components above.
+The [SPARQL browser](5_sparql-queries/tools/sparql-browser/README.md) in `5_sparql-queries/tools/sparql-browser` is a static web page (published via GitHub Pages) that lists these queries and runs them in the browser with [Comunica](https://comunica.dev/) against the JSON-LD and Turtle files in the `data/` folders.
+
+> **Note:** The SPARQL browser (web page, build script and GitHub Pages workflow) was built by [Claude](https://claude.com/claude-code) (Anthropic), an AI assistant, on behalf of the repository maintainers.

@@ -1,0 +1,33 @@
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+PREFIX gndo: <https://d-nb.info/standards/elementset/gnd#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX schema: <http://schema.org/>
+PREFIX rocrate: <https://w3id.org/ro/crate/1.2/context#>
+PREFIX eln: <https://eln-provenance.elaine.uni-rostock.de/protocols/>
+PREFIX elaine: <https://eln-provenance.elaine.uni-rostock.de/ontology/0.1/>
+
+# The following query answers the question:
+# > Why did particular experiment not contribute to the data analysis for the mean of 178.2?
+#
+# It involves the ELN experiment, the Jupyter Notebook analysis as well as both provenance types:
+# workflow provenance (wp – prefix) and data provenance (dp - prefix)
+
+SELECT DISTINCT ?eln_protocol ?status ?name
+WHERE {
+  ?eln_protocol prov:qualifiedAssociation ?association .
+  FILTER NOT EXISTS { ?parent rocrate:hasPart ?eln_protocol }
+  OPTIONAL { ?eln_protocol elaine:experiment_success ?status }
+  OPTIONAL { ?eln_protocol foaf:name ?name }
+
+  FILTER NOT EXISTS {
+    ?eln_protocol rocrate:hasPart+ ?eln_step .
+    ?eln_source prov:wasGeneratedBy ?eln_step .
+    ?wp_source prov:wasDerivedFrom ?eln_source .
+    ?wp_source schema:hasPart ?dp_source .
+    ?dp_activity prov:used ?dp_source .
+    ?dp_result prov:wasGeneratedBy ?dp_activity .
+    ?dp_result prov:value "178.2" .
+  }
+}
+ORDER BY ?eln_protocol

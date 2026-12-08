@@ -1,0 +1,17 @@
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rocrate: <https://w3id.org/ro/crate/1.2/context#>
+PREFIX eln: <https://eln-provenance.elaine.uni-rostock.de/protocols/>
+PREFIX jupyter: <https://eln-provenance.elaine.uni-rostock.de/jupyter/>
+
+# The following query answers the question:
+# > When were the experiments and the data analysis published?
+#
+# It involves the ELN experiment, the Jupyter Notebook analysis
+
+SELECT ?step ?date
+WHERE {
+  ?step rocrate:datePublished ?date .
+}

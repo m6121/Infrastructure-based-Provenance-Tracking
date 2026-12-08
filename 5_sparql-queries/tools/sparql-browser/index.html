@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Provenance SPARQL Queries</title>
+  <meta name="description" content="Run the SPARQL queries of the Infrastructure-based Provenance Tracking repository in the browser with Comunica.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <h1>Provenance SPARQL Queries</h1>
+      <p>Infrastructure-based Provenance Tracking · queries run in your browser with <a href="https://comunica.dev/" target="_blank" rel="noopener">Comunica</a></p>
+    </div>
+    <div id="store-status" class="store-status" role="status">Loading data…</div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <section>
+        <h2>Queries</h2>
+        <nav id="query-list" class="query-list" aria-label="Queries"></nav>
+      </section>
+      <section>
+        <h2>Data sources</h2>
+        <p class="hint">All files are merged into one graph. Untick a file to leave it out.</p>
+        <div id="source-list" class="source-list"></div>
+      </section>
+    </aside>
+
+    <main class="main">
+      <div class="query-head">
+        <div>
+          <div id="query-group" class="query-group"></div>
+          <h2 id="query-title">Select a query</h2>
+        </div>
+        <div class="actions">
+          <a id="query-download" class="btn ghost" href="#" download hidden>Download</a>
+          <button id="reset-btn" class="btn ghost" type="button" hidden>Reset</button>
+          <button id="run-btn" class="btn primary" type="button" disabled>Run query</button>
+        </div>
+      </div>
+
+      <div class="editor" id="editor">
+        <pre class="editor-highlight" aria-hidden="true"><code id="highlight"></code></pre>
+        <textarea id="query-text" spellcheck="false" wrap="off" autocomplete="off" autocapitalize="off" aria-label="SPARQL query"></textarea>
+      </div>
+      <p class="hint">You can edit the query before running it (Ctrl/⌘ + Enter). Edits are not saved.</p>
+
+      <section class="results">
+        <div class="results-head">
+          <h2>Results</h2>
+          <div class="results-tools">
+            <label class="toggle"><input type="checkbox" id="short-iris" checked> Short IRIs</label>
+            <button id="csv-btn" class="btn ghost small" type="button" hidden>CSV</button>
+          </div>
+        </div>
+        <div id="result-meta" class="result-meta"></div>
+        <div id="results" class="results-body"><p class="empty">Run a query to see its results.</p></div>
+      </section>
+    </main>
+  </div>
+
+  <footer class="footer">
+    This tool was built by <a href="https://claude.com/claude-code" target="_blank" rel="noopener">Claude</a> (Anthropic), an AI assistant, on behalf of the repository maintainers.
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

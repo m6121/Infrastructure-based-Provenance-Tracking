@@ -1,0 +1,19 @@
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rocrate: <https://w3id.org/ro/crate/1.2/context#>
+PREFIX eln: <https://eln-provenance.elaine.uni-rostock.de/protocols/>
+
+# The following query answers the question:
+# > Where was a particular experiment conducted?
+
+SELECT ?experiment ?organization
+WHERE {
+  filter strends(str(?experiment),'protocol') .
+  ?experiment prov:qualifiedAssociation ?association .
+  ?association prov:agent ?agent .
+  ?agent rocrate:affiliation ?org .
+  ?org foaf:name ?organization
+}

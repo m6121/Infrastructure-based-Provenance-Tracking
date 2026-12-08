@@ -1,0 +1,17 @@
+{
+  "name": "sparql-browser-rdf-bundle",
+  "private": true,
+  "description": "Rebuilds ../rdf-bundle.min.js (Comunica + N3 + JSON-LD parser for the browser).",
+  "scripts": {
+    "build": "esbuild entry.mjs --bundle --format=esm --minify --platform=browser --target=es2020 --define:global=globalThis --inject:./shim.mjs --alias:stream=readable-stream --outfile=../rdf-bundle.min.js"
+  },
+  "devDependencies": {
+    "@comunica/query-sparql": "5.5.1",
+    "buffer": "^6.0.3",
+    "esbuild": "0.28.2",
+    "jsonld-streaming-parser": "5.0.2",
+    "n3": "2.13.12",
+    "process": "^0.11.10",
+    "readable-stream": "^4.8.0"
+  }
+}

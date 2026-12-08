@@ -1,0 +1,49 @@
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rocrate: <https://w3id.org/ro/crate/1.2/context#>
+PREFIX elntmp: <https://eln-provenance.elaine.uni-rostock.de/protocols/template/>
+PREFIX elaine: <https://eln-provenance.elaine.uni-rostock.de/ontology/0.1/>
+
+# The following query answers the questions for a single experiment phase:
+# > Which parameters and values are employed within an experiment?
+
+SELECT
+  ?protocol
+  ?name
+  ?status
+  (GROUP_CONCAT(?parameters; SEPARATOR=" | " )
+    AS ?stimparameters)
+WHERE {
+  SELECT ?protocol ?name ?status ?part
+    (GROUP_CONCAT(DISTINCT ?value_text; SEPARATOR=", " ) AS ?parameters)
+    (COUNT(DISTINCT ?prev_activity) AS ?prevsteps)
+  WHERE {
+    ?protocol elaine:experiment_success ?status .
+    ?protocol prov:qualifiedAssociation [prov:hadPlan elntmp:ca-imaging] .
+    ?protocol foaf:name ?name .
+    ?protocol rocrate:hasPart ?part .
+      ?part prov:qualifiedAssociation [prov:hadPlan ?sub_template] .
+    ?part rocrate:hasPart ?sub_step .
+    ?part (prov:wasInformedBy)+ ?prev_activity .
+
+    ?sub_step <http://purl.obolibrary.org/obo/OBI_0001938> [
+      rocrate:value ?value ;
+      <http://purl.obolibrary.org/obo/IAO_0000039> ?unit ;
+      rdfs:label ?value_text
+    ]
+    VALUES ?unit {
+        <http://purl.obolibrary.org/obo/UO_0000106>
+        <http://purl.obolibrary.org/obo/UO_0000218>
+      } .
+    VALUES ?sub_template {
+        elntmp:ca-imaging_approach_with_stimulation
+        elntmp:ca-imaging_approach_without_stimulation
+      }
+  }
+  GROUP BY ?protocol ?name ?status ?part
+  ORDER BY ?protocol ?prevsteps
+}
+GROUP BY ?protocol ?name ?status
