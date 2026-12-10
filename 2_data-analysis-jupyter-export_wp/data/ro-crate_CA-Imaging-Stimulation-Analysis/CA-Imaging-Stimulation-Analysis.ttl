@@ -5018,7 +5018,7 @@ repr:Source0 a p-plan:Variable ;
 $^1$ University Library, University of Rostock, Rostock <br>
 $^2$ Data Science and Machine Learning Group, Wismar University of Applied Sciences, Wismar <br>
 $^3$ Faculty for Informatics and Data Science, University of Regensburg, Regensburg, <br>
-$^4$ Department of Cell Biology, Rostock University Medical Center, Rostock
+$^4$ Institute of Cell Biology, Rostock University Medical Centre, Rostock
 
 **Abstract**:
 This Jupyter notebook encodes parts of the data analysis that was done for the following article: 
