@@ -29,7 +29,7 @@ const DEFAULT_PREFIXES = {
   gndo: 'https://d-nb.info/standards/elementset/gnd#',
   'p-plan': 'http://purl.org/net/p-plan/#',
   repr: 'https://w3id.org/reproduceme#',
-  dwprov: 'https://w3id.org/DWprov#',
+  dwprov: 'https://www.w3id.org/dwprov#',
   elaine: 'https://eln-provenance.elaine.uni-rostock.de/ontology/0.1/',
 };
 
