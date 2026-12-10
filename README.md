@@ -73,13 +73,13 @@ The Jupyter Notebook has been adapted from *Max Schröder, Susanne Staehlke, J. 
 *Note that input data has been manually converted from Excel XML files from ELN experiments (component 1) into CSV files.
 The main purpose is easier reading of input data in the R data analysis.*
 
-## Integration into Manuscript
+### Integration into Manuscript
 
 The integration of the extracted semantic knowledge into the manuscript is illustrated in folder `4_publication-integration`.
 The `manuscript.tex` contains the source code of the manuscript.
 Compilation of the manuscript creates `manuscript.xmp_metadata.xml` as a sidecar to the corresponding PDF file.
 
-## SPARQL Queries
+### SPARQL Queries
 
 The folder `5_sparql-queries` contains SPARQL queries over the semantic models created by the components above.
 The [SPARQL browser](5_sparql-queries/tools/sparql-browser/README.md) in `5_sparql-queries/tools/sparql-browser` is a static web page (published via GitHub Pages) that lists these queries and runs them in the browser with [Comunica](https://comunica.dev/) against the JSON-LD and Turtle files in the `data/` folders.
