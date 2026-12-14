@@ -1,0 +1,39 @@
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX schema: <http://schema.org/>
+PREFIX rocrate: <https://w3id.org/ro/crate/1.2/context#>
+PREFIX dwprov: <https://w3id.org/dwprov#>
+PREFIX elaine: <https://eln-provenance.elaine.uni-rostock.de/ontology/0.1/>
+PREFIX dp: <http://eln-provenance.elaine.uni-rostock.de/data-provenance/>
+
+# The following query answers the question:
+# > Where does result1 (mean intensity of 178.2 for 1V_20Hz at time 240) come from?
+#
+# It traces result1 back through all components of the pipeline:
+# data provenance of the analysis (dp – output.ttl), the Jupyter Notebook (wp),
+# the manual XML -> CSV conversion (prov:wasDerivedFrom) and the ELN experiments (wp).
+
+SELECT ?value ?description ?notebook_cell ?where_provenance ?dp_source
+  ?wp_source ?eln_source ?eln_step ?eln_protocol ?name ?status
+WHERE {
+  # data provenance (component 3)
+  dp:result_1 prov:value ?value ;
+    rdfs:comment ?description ;
+    schema:isPartOf ?notebook_cell ;
+    prov:wasGeneratedBy ?dp_activity .
+  ?dp_activity prov:used ?dp_source .
+  OPTIONAL { ?dp_activity dwprov:hasWhereDataProvenance [ prov:value ?where_provenance ] }
+  # Jupyter Notebook input files (component 2)
+  ?wp_source schema:hasPart ?dp_source .
+  # manual XML -> CSV conversion
+  ?wp_source prov:wasDerivedFrom ?eln_source .
+  # ELN experiment (component 1)
+  ?eln_source prov:wasGeneratedBy ?eln_step .
+  ?eln_protocol rocrate:hasPart ?eln_step .
+  FILTER NOT EXISTS { ?parent rocrate:hasPart ?eln_protocol }
+  OPTIONAL { ?eln_protocol foaf:name ?name }
+  OPTIONAL { ?eln_protocol elaine:experiment_success ?status }
+}
+ORDER BY ?eln_protocol ?eln_source
