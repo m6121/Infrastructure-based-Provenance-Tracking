@@ -1,5 +1,5 @@
 @prefix : <http://eln-provenance.elaine.uni-rostock.de/data-provenance/> .
-@prefix dwprov: <https://w3id.org/DWprov#> .
+@prefix dwprov: <https://www.w3id.org/dwprov#> .
 @prefix ns1: <http://schema.org/> .
 @prefix prov: <http://www.w3.org/ns/prov#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
